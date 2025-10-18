@@ -1,0 +1,45 @@
+body {
+  background-color: #f9ebd2;
+}
+
+.popup {
+  display: none;
+  max-width: 500px;
+  background-color: white;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  margin: 20px auto;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-header {
+  background-color: #f2f2f2;
+  border-bottom: 1px solid #ddd;
+}
+
+.dot {
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  display: flex;
+}
+
+.red { background-color: #ff605c; }
+.yellow { background-color: #ffbd44; }
+.green { background-color: #00ca4e; }
+
+.close-popup {
+  cursor: pointer;
+  font-size: 18px;
+  color: #333;
+}
+
+.invalid-feedback {
+  display: none;
+}
+input.is-invalid {
+  display: flex;
+}
+.invalid-feedback { display: flex; }
